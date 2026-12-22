@@ -1,0 +1,40 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{Common-sample estimates at the selected factor rank $r=8$.}\label{tab:emp_est}
+\begin{tabular}{lrrrr}
+\toprule
+Estimator & $\phi$ & $\beta_1$ & $\beta_2$ & $\beta_3$ \\
+\midrule
+\multicolumn{5}{l}{\textit{$K=1$}} \\
+JBA & 0.0968 (0.0197) & 0.0862 (0.0100) & --- & --- \\
+IFE & 0.0868 (0.0143) & 0.0805 (0.0092) & --- & --- \\
+MW & 0.1040 (0.0143) & 0.0771 (0.0092) & --- & --- \\
+IV2 & 0.3768 (0.0818) & 0.0343 (0.0191) & --- & --- \\
+DCCEP & -0.0427 & 0.1344 & --- & --- \\
+agLasso & 0.1039 & 0.1110 & --- & --- \\
+post-agLasso & 0.1103 & 0.0961 & --- & --- \\
+\addlinespace
+\multicolumn{5}{l}{\textit{$K=2$}} \\
+JBA & 0.1003 (0.0193) & 0.0838 (0.0102) & 0.0111 (0.0071) & --- \\
+IFE & 0.0868 (0.0143) & 0.0783 (0.0093) & 0.0141 (0.0066) & --- \\
+MW & 0.1042 (0.0143) & 0.0745 (0.0093) & 0.0171 (0.0066) & --- \\
+IV2 & 0.4002 (0.0497) & 0.0632 (0.0125) & 0.0143 (0.0077) & --- \\
+DCCEP & -0.0523 & 0.1251 & 0.0168 & --- \\
+agLasso & 0.1038 & 0.1103 & 0.0064 & --- \\
+post-agLasso & 0.1104 & 0.0944 & 0.0108 & --- \\
+\addlinespace
+\multicolumn{5}{l}{\textit{$K=3$}} \\
+JBA & 0.1028 (0.0189) & 0.0816 (0.0101) & 0.0066 (0.0075) & 0.0105 (0.0076) \\
+IFE & 0.0865 (0.0143) & 0.0772 (0.0093) & 0.0120 (0.0068) & 0.0086 (0.0071) \\
+MW & 0.1038 (0.0143) & 0.0733 (0.0093) & 0.0148 (0.0068) & 0.0096 (0.0071) \\
+IV2 & 0.6067 (0.0241) & 0.0783 (0.0140) & 0.0079 (0.0087) & -0.0012 (0.0090) \\
+DCCEP & -0.0157 & 0.1148 & 0.0155 & 0.0115 \\
+agLasso & 0.1034 & 0.1078 & 0.0014 & 0.0181 \\
+post-agLasso & 0.1100 & 0.0923 & 0.0069 & 0.0160 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{0.96\linewidth}\footnotesize
+Notes: JBA is the bias-adjusted center with the baseline row covariance. Parentheses report model-based standard errors where implemented, not validated confidence statements under misspecification. DCCEP uses 63 periods; the others use 67. Lu--Su-style implementations are partial (see text). Dashes denote absent regressors.
+\end{minipage}
+\end{table}

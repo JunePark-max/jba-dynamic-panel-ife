@@ -1,0 +1,56 @@
+JBA empirical application with K = 1, 2, 3 regressors — specification fixed before the new data are seen
+Written 2026-12-21, before any download of the order-book and production-expectation series.
+The SHA256 of this file is recorded in results/manifest.json.
+
+1. Data
+- Outcome and price expectations: data/panel.csv (frozen extract used in the paper; 355 country-industry
+  units, 2005-01 to 2025-12). Not re-downloaded, so K = 1 is identical to the paper.
+- New regressors: DG ECFIN Business and Consumer Surveys, industry, NACE 2 sub-sectors, seasonally adjusted
+  balances (latest release available on the download date):
+    x2 = Q5 production expectations for the months ahead
+    x3 = Q2 assessment of order-book levels
+  The downloaded Q6 (selling price expectations) is used only to check that the file was parsed correctly
+  (pooled correlation with panel.csv at least 0.95 and at least 90% of units matched). If the check fails,
+  nothing is estimated.
+
+2. Sample
+- full355: all 355 units, K = 1 only (paper replication).
+- common: units with no missing Q2 or Q5 month in 2005-01 to 2025-12. No interpolation. K = 1, 2, 3 are all
+  estimated on this same sample so that the effect of adding regressors is not confounded with the sample.
+
+3. Variables (identical construction for every balance)
+- Quarterly averages; balances divided by ten; inflation y_it = 100 log(P_it / P_i,t-1).
+- Expanding-window innovation: for each quarter s a pooled AR(1) with unit intercepts is fitted on data strictly
+  before s; e_is = S_is - a_i,s-1 - rho_s-1 S_i,s-1. Pooling is over the units of the estimation sample.
+- Regressors enter with one lag, x_kit = e_k,i,t-1. T = 67 (2009Q2–2025Q4).
+- Regressor order is fixed: K = 2 adds production expectations; K = 3 adds order books.
+
+4. Factor number
+- IC2 on the IFE residuals, searched over r = 1..12 (extends the paper's 1..8, whose choice hit the boundary),
+  separately for each sample and K. The selected rank is the main specification.
+- Robustness: r = 6..12 for IFE, MW and JBA.
+
+5. Estimators
+- JBA (Main 07, general K, full auxiliary covariance), feedback orders 0..4 averaged, regressors scaled by
+  their standard deviations and coefficients mapped back to original units. Inference: bias-adjusted center
+  with row covariance V_R (baseline and allocated-initial "joint" variants).
+- IFE (Bai 2009 least squares) and MW (Moon–Weidner 2017 bias correction, bandwidth 5); both with the
+  heteroskedasticity-robust sandwich at the IFE solution.
+- At the selected rank only: IV2 (Claude's implementation following Norkute, Sarafidis, Yamagata and Cui 2021;
+  regressor factor number by IC2 on the stacked regressors, outcome factor number = selected rank), pooled
+  dynamic CCE (DCCEP, four lags of cross-sectional averages), agLasso and post-agLasso (partial Lu–Su-style
+  implementation, start rank 8).
+- Reported for every estimator: coefficients, SEs where available, Wald test that all slopes are zero.
+
+6. Diagnostics (descriptive; no estimator is chosen with them)
+- Pooled autocorrelations of outcome residuals (lags 1–4).
+- For each regressor: autocorrelation of auxiliary residuals after projecting out factors and four lagged
+  outcome residuals; kappa check for a direct lagged-outcome effect on the regressor (unit-clustered t).
+- Feedback strength from the JBA nuisance fit, per regressor: fitted gamma, A_gamma = (s_u/s_vk)(sum|gamma_k|)^2,
+  q_gamma = share of the auxiliary innovation variance explained by feedback; auxiliary error correlations.
+- The Z_P serial-dependence test is derived for K = 1 only; it is not computed for K > 1 here.
+
+7. What will not be done
+- No change of variables, sample, timing, rank rule or estimator after the results are seen. Any additional
+  analysis will be reported as exploratory and labelled as such.
+- Signs and sizes of coefficients are not pre-specified; interpretation is descriptive.

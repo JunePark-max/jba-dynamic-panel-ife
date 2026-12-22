@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\caption{Comparative 95\% coverage by feedback order (percent)}
+\label{tab:mc_comparative}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rlccccc}
+\toprule
+$p_0$ & Method & $\phi$ & $\beta_1$ & $\beta_2$ & $\beta_3$ & Joint \\
+\midrule
+0 & JBA & 75.8--95.5 & 93.0--96.0 & 92.0--96.0 & 93.0--94.8 & 76.8--94.8 \\
+0 & MW & 12.2--94.2 & 62.3--95.5 & 67.8--95.2 & 80.2--94.0 & 14.0--93.0 \\
+0 & IV2 & 91.2--97.0 & 92.5--97.0 & 92.5--96.0 & 93.0--94.5 & 89.2--94.8 \\
+2 & JBA & 71.5--94.8 & 92.2--96.8 & 93.0--96.0 & 91.8--96.0 & 74.8--94.5 \\
+2 & MW & 15.2--92.2 & 51.5--95.0 & 66.8--94.5 & 75.2--93.8 & 15.8--92.8 \\
+2 & IV2 & 46.8--89.5 & 46.5--95.0 & 62.7--88.2 & 76.8--94.0 & 25.8--89.8 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize Ranges across $(K,\rho,T)$, pooling 400 panels per cell. JBA uses bias-adjusted baseline inference; all order-specific coefficient and joint ranges are computed from the archived replication-level results. IV2 is a study-specific implementation, with its exogenous-regressor instrument restrictions violated at $p_0=2$.\end{minipage}
+\end{table}

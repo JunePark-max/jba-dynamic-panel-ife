@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\caption{JBA coverage across regressor dimensions and correlations (percent)}
+\label{tab:mc_cov}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rlccccc}
+\toprule
+$T$ & Variant & $\phi$ & $\beta_1$ & $\beta_2$ & $\beta_3$ & Joint \\
+\midrule
+10 & baseline & 73.6--85.6 & 94.0--94.9 & 94.8--95.1 & 94.0--94.6 & 75.8--85.6 \\
+10 & joint & 78.5--89.1 & 93.6--95.1 & 94.8--95.2 & 94.1--94.8 & 79.4--88.1 \\
+20 & baseline & 87.2--91.1 & 93.2--94.5 & 92.9--94.4 & 95.0--95.4 & 88.0--90.1 \\
+20 & joint & 89.2--91.9 & 93.2--94.4 & 92.8--94.6 & 95.0--95.4 & 89.1--91.2 \\
+50 & baseline & 93.1--94.5 & 94.1--95.0 & 95.4--95.4 & 92.4--93.6 & 92.5--94.2 \\
+50 & joint & 93.4--94.8 & 94.0--95.0 & 95.0--95.4 & 92.2--93.6 & 92.8--94.6 \\
+100 & baseline & 93.4--94.6 & 94.4--95.0 & 92.6--94.1 & 93.4--94.0 & 91.9--93.1 \\
+100 & joint & 94.0--95.0 & 94.4--94.9 & 92.6--94.1 & 93.4--94.2 & 91.5--93.2 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize Minimum--maximum across applicable $(K,\rho)$ cells, pooling 800 panels per cell. Nominal coverage is 95\%. The last column refers to the $(K+1)$-dimensional Wald region; the joint variant refers instead to the initial-state allocation modification.\end{minipage}
+\end{table}

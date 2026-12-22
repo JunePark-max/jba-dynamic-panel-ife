@@ -1,0 +1,15 @@
+{
+ "hashes": {
+  "run_largeT.py": "d18cb0a6633eabe8ea720fb5d4493c6a1e671cccbe4cf5da6ae0c33c54343f87",
+  "dgp_k.py": "1f907eb2b0c8a43e9c6276d924f40a644e6d852de916cba00d90e0bbf126ffe3",
+  "jba_k.py": "489faec63fc42452ba22fd1eff1c9597f2ae38a213af40a41903d63909142aa2",
+  "mw2017.py": "3db9d8d5dbcb136c06341b53e3140cea1a5c8709154b28969c92c93c2b99a597",
+  "bai_struct_fast.py": "3e25884a82eeb13cc116c7edf9800a2f94659d04b8d9fcc9f850e938f8e73218",
+  "bai_struct.py": "2f57e143e02d108c0c3e9945b596ac15a097ff0db4589dfca570eda8b774cf7a"
+ },
+ "python": "3.12.10",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "pandas": "3.1.2",
+ "algorithm": "ECM exact profiled GLS; maxit 3000; original theta_tol"
+}

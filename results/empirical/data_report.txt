@@ -1,0 +1,5 @@
+run: 2026-12-21T14:20:43
+source: local file industry_subsectors_sa_nace2.zip
+zip SHA256: 9bd537627b1921a447245f0fa67180faa3ae1fd784dcb5adfdb9dff0b8b0084b  bytes: 21890076
+parsed series: 1296 (q2 432, q5 432, q6 432)
+Q6 validation vs panel.csv: matched units 355/355, pooled corr 1.0000, median |diff| 0.000 balance points, share exactly equal (|diff|<0.05) 1.000

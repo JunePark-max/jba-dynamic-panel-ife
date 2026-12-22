@@ -1,0 +1,18 @@
+{
+ "files": {
+  "extra_estimators.py": "c15e9154715cbfcf8cc8c4967da639dc474a4c560d312b18c232b332624de22f",
+  "get_survey.py": "6c91bf58748669957b8fb7451b54a7c48eca13faabdfc78f1865356da7855cc1",
+  "jba_infer_k.py": "2ebc6b9eb7f46207344c28580cac3209dd0e7da1456fa56aa5f388147321151a",
+  "jba_k.py": "489faec63fc42452ba22fd1eff1c9597f2ae38a213af40a41903d63909142aa2",
+  "lusu_k.py": "a0589e19f15538a295c71c8c19d17de2083dddafe3501d0e6e19620d12ae5773",
+  "mw2017.py": "3db9d8d5dbcb136c06341b53e3140cea1a5c8709154b28969c92c93c2b99a597",
+  "pipeline.py": "b1d9bbcf204b8a3e1567e43323fa170520be28d436378f9961d915f12aaa1612",
+  "run_empirical.py": "8a10a911437b82ac35cbbf81d3be00086ab6bfceab695c2dbf4697b2fc3efe51"
+ },
+ "data": {
+  "panel.csv": "731694c0c1165612855d427079fb76cbf2bf9b09b4e2d1693cf455c545d91f07",
+  "survey_subsectors.csv": "8ae6820f14d7535a283c87fb29858b071fddb138fe6782321d1c46993926e299"
+ },
+ "prereg": "e91c15d3bfb787b7e4c07c96f151ea0e6f0a869f2d8c7f6a0e370c06ff29ac8c",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}
