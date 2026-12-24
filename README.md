@@ -120,7 +120,7 @@ system directly and is not Bai's original estimator.
 ## Use of AI tools
 
 ChatGPT (OpenAI) and Claude (Anthropic) were used in this project, including for
-theoretical derivations, code, simulations, data analysis and drafting. The author
+theoretical derivations, code, simulations, data analysis and drafting. June Park
 directed the work and is responsible for its content.
 
 ## Citation
