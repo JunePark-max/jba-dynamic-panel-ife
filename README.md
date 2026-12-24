@@ -13,12 +13,32 @@ x_it = Δ_i'f_t + Σ_j γ_j u_i,t-j + v_it
 ```
 
 > **Code availability.** The JBA estimator and its inference code are not included
-> in this repository while the paper is under review; they will be released after
-> publication. Everything else is here: archived JBA results, the data, the
+> in this repository; they are kept private until the method is published. Everything else is here: archived JBA results, the data, the
 > data-generating process, all benchmark estimators, and the scripts that rebuild
 > every table of the paper.
 
-## Main findings
+## Update, December 2026: extended model and a stock-market application
+
+The model now also lets the regressors depend on their own lags and on the lagged
+outcome. Results, data preparation and benchmark code are in [`extended/`](extended/).
+They are newer than the paper in `paper/`, which covers the original model.
+
+- **Application.** Weekly trading volume and volatility of about 400–470 US stocks,
+  2013–2023. The specification was fixed on data up to February 2018 and then applied
+  once, unchanged, to the next five years. The estimates were almost the same: JBA
+  persistence 0.52 in all four samples, and a volatility coefficient between −0.13 and −0.11.
+- **Short samples.** Estimates from 21- and 42-week windows were compared with a 169-week
+  estimate. JBA was closer than bias-corrected IFE in 33 of 36 comparisons in the first
+  period and 32 of 36 in the second. Dynamic CCE was as close or closer in many cases.
+- **Simulation (22,300 panels).** Lower persistence RMSE than IFE and its bias correction in
+  all 90 main designs. The known failures are reported too, most importantly when a lag is
+  missing from the regressor equation.
+
+![Short-window estimates against the long sample](extended/figures/short_windows.png)
+
+*Smaller is better. One regressor (K = 1). The 169-week value is a bias-corrected IFE estimate, not a known true value.*
+
+## Main findings of the paper (original model)
 
 - **Simulation (16,000 panels; K = 1, 2, 3 regressors; T = 10–100).** JBA has a lower
   RMSE than the Moon–Weidner (2017) bias-corrected IFE estimator in all 64
@@ -49,6 +69,7 @@ code/
   bai_comparison/   JBA vs Bai-type quasi-FIML comparison (T = 10, 20)
   bai2024_table2/   approximate replication of Bai (2024), Table 2
   tables/           rebuild every table of the paper from archived results
+extended/     December 2026 update: extended model, stock application, 22,300-panel study
 results/
   simulation/raw/        replication-level results, 160,000 rows (all estimators, incl. JBA)
   simulation/summaries/  cell summaries
@@ -95,6 +116,12 @@ IV2 (following Norkute, Sarafidis, Yamagata and Cui, 2021), the agLasso estimato
 quasi-FIML are independent implementations written for this study; none is the
 original authors' code. The Bai-type estimator parameterizes the paper's structural
 system directly and is not Bai's original estimator.
+
+## Use of AI tools
+
+ChatGPT (OpenAI) and Claude (Anthropic) were used in this project, including for
+theoretical derivations, code, simulations, data analysis and drafting. The author
+directed the work and is responsible for its content.
 
 ## Citation
 
